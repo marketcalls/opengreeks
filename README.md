@@ -296,6 +296,12 @@ Algorithmic credit:
 - **A. R. Wichura** — "Algorithm AS 241" (Appl. Stat., 1988). Inverse normal CDF.
 - **John Hull** and **Espen Haug** — textbook formula references; their Black-76 / BS / BSM examples are the validation anchors in `bench/bench_parity.py`.
 
+## Openflare Technologies Ecosystem
+
+This project is part of the **Openflare Technologies Ecosystem**, created by **Rajandran R** and developed and maintained by **Openflare Technologies**.
+
+Website: [openflare.in](https://openflare.in)
+
 ## License
 
 MIT — Copyright (c) 2026 Marketcalls / Rajandran R. See [LICENSE](LICENSE).
